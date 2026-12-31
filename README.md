@@ -2,141 +2,110 @@
 
 # Kevin García Santos
 
-### Desarrollador de Software
+**Desarrollador de Software · Backend, Sistemas y Aplicaciones**
 
-Ingeniería en Desarrollo y Gestión de Software · UTVCO, Oaxaca 🇲🇽
+Ingeniería en Desarrollo y Gestión de Software · UTVCO, Oaxaca, México
 
-Desarrollo aplicaciones web, APIs y sistemas orientados a datos, con interés en backend, bases de datos y arquitectura de software.
+Construyo APIs, aplicaciones full-stack y herramientas orientadas al rendimiento, con enfoque en arquitectura limpia y código mantenible.
 
 <br>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)](https://linkedin.com/in/kevin-garcía-santos-3185692ba)
-[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)](mailto:kevingrst189@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)](https://github.com/KevinGRST)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/kevin-garcía-santos-3185692ba)
+[![Gmail](https://img.shields.io/badge/Email-17151D?style=for-the-badge&logo=gmail&logoColor=9D4EDD)](mailto:kevingrst189@gmail.com)
+<!-- Descomenta estas dos líneas en cuanto aprueben ObsidianBench -->
+<!-- [![Modrinth](https://img.shields.io/badge/Modrinth-1BD96A?style=for-the-badge&logo=modrinth&logoColor=17151D)](https://modrinth.com/project/obsidianbench) -->
+<!-- [![CurseForge](https://img.shields.io/badge/CurseForge-F16436?style=for-the-badge&logo=curseforge&logoColor=white)](https://www.curseforge.com/members/kevingrst/projects) -->
 
 </div>
 
 ---
 
-## 👨‍💻 Sobre mí
+## Sobre mí
 
-Soy estudiante de **Ingeniería en Desarrollo y Gestión de Software**, enfocado en el desarrollo de aplicaciones y servicios de software.
+Estudiante de **Ingeniería en Desarrollo y Gestión de Software** enfocado en diseñar sistemas con una base interna sólida: desde el modelado de datos y APIs REST hasta interfaces limpias en web, móvil y escritorio.
 
-Me interesa especialmente construir sistemas que tengan una buena estructura interna, desde el diseño de APIs y bases de datos hasta la integración con aplicaciones web y móviles.
-
-Actualmente trabajo principalmente con **TypeScript, NestJS, Angular, PostgreSQL y Firebase**, además de explorar tecnologías como **Rust, Kotlin y Python**.
-
-### Áreas de interés
-
-* Desarrollo de APIs REST
-* Backend y arquitectura de aplicaciones
-* Bases de datos SQL y NoSQL
-* Desarrollo web
-* Desarrollo móvil
-* Seguridad y autenticación
-* Sistemas y programación de bajo nivel
-* Arquitectura y diseño de software
+Además del desarrollo de aplicaciones con **TypeScript, NestJS y React/Next.js**, me interesa entender cómo funciona el software cerca del hardware: actualmente exploro **Rust**, programación de sistemas, rendimiento y gestión de recursos.
 
 ---
 
-## 🛠️ Tecnologías
+## Proyectos destacados
 
-### Desarrollo principal
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square\&logo=typescript\&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square\&logo=nestjs\&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square\&logo=angular\&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square\&logo=mongodb\&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=flat-square\&logo=firebase\&logoColor=white)
-
-### Lenguajes
-
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square\&logo=typescript\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square\&logo=kotlin\&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square\&logo=rust\&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)
-![Java](https://img.shields.io/badge/Java-F89820?style=flat-square\&logo=openjdk\&logoColor=white)
-
-### Herramientas
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square\&logo=git\&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat-square\&logo=visualstudiocode\&logoColor=white)
-![WebStorm](https://img.shields.io/badge/WebStorm-000000?style=flat-square\&logo=webstorm\&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square\&logo=figma\&logoColor=white)
-
----
-
-## 🚀 Proyectos destacados
-
-### 🏠 HouseControl
-
-Aplicación Android para automatización y control de dispositivos mediante **ESP32**.
-
-**Tecnologías:** Kotlin · Jetpack Compose · Firebase
-
-[Ver repositorio →](https://github.com/KevinGRST/HouseControl)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>ObsidianBench</h3>
+      <p>Mod client-side para Minecraft 1.21.4 (Fabric) que analiza localmente el hardware del usuario, calcula un puntaje de rendimiento y optimiza ajustes de video sin configuración manual.</p>
+      <p><code>Java 21</code> <code>Fabric API</code> <code>OSHI</code> <code>Custom UI</code></p>
+      <p><em>Proyecto cerrado (All Rights Reserved) · Lanzamiento v1.0.0 en CurseForge y Modrinth</em></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KevinGRST/HouseControl">HouseControl</a></h3>
+      <p>Prototipo IoT y aplicación móvil nativa en Android para el control y automatización de dispositivos domésticos en tiempo real mediante microcontroladores ESP32.</p>
+      <p><code>Kotlin</code> <code>Jetpack Compose</code> <code>ESP32 / C++</code> <code>Firebase</code></p>
+      <p><a href="https://github.com/KevinGRST/HouseControl">Ver repositorio →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KevinGRST/farmacia">Farmacia</a></h3>
+      <p>Sistema web full-stack para gestión y consulta de catálogo farmacéutico con búsqueda, filtrado por categorías y flujo de autenticación.</p>
+      <p><code>NestJS</code> <code>Angular</code> <code>TypeScript</code> <code>PostgreSQL</code></p>
+      <p><a href="https://github.com/KevinGRST/farmacia">Ver repositorio →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/KevinGRST/recetas">Recetas</a></h3>
+      <p>Aplicación web responsiva orientada a la consulta y organización estructurada de recetas por categorías con persistencia en la nube.</p>
+      <p><code>Angular</code> <code>TypeScript</code> <code>Firebase</code></p>
+      <p><a href="https://github.com/KevinGRST/recetas">Ver repositorio →</a></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
+## Stack tecnológico
 
-### 💊 Farmacia
+**Backend y Datos**
 
-Sistema web para la gestión y consulta de productos de una farmacia, con catálogo, búsqueda, categorías y funcionalidades de autenticación.
+![TypeScript](https://img.shields.io/badge/TypeScript-17151D?style=flat-square&logo=typescript&logoColor=3178C6)
+![Node.js](https://img.shields.io/badge/Node.js-17151D?style=flat-square&logo=nodedotjs&logoColor=339933)
+![NestJS](https://img.shields.io/badge/NestJS-17151D?style=flat-square&logo=nestjs&logoColor=E0234E)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17151D?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/MySQL-17151D?style=flat-square&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/MongoDB-17151D?style=flat-square&logo=mongodb&logoColor=47A248)
+![Firebase](https://img.shields.io/badge/Firebase-17151D?style=flat-square&logo=firebase&logoColor=FFCA28)
 
-**Tecnologías:** Angular · NestJS · TypeScript · PostgreSQL
+**Frontend y Móvil**
 
-[Ver repositorio →](https://github.com/KevinGRST/farmacia)
+![React](https://img.shields.io/badge/React-17151D?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-17151D?style=flat-square&logo=nextdotjs&logoColor=FFFFFF)
+![Angular](https://img.shields.io/badge/Angular-17151D?style=flat-square&logo=angular&logoColor=DD0031)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-17151D?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+![Kotlin](https://img.shields.io/badge/Kotlin-17151D?style=flat-square&logo=kotlin&logoColor=7F52FF)
+
+**Sistemas y Otros Lenguajes**
+
+![Java](https://img.shields.io/badge/Java_21-17151D?style=flat-square&logo=openjdk&logoColor=F89820)
+![Rust](https://img.shields.io/badge/Rust-17151D?style=flat-square&logo=rust&logoColor=FFFFFF)
+![C++](https://img.shields.io/badge/C++-17151D?style=flat-square&logo=cplusplus&logoColor=00599C)
+![Python](https://img.shields.io/badge/Python-17151D?style=flat-square&logo=python&logoColor=3776AB)
+
+**Herramientas y Entorno**
+
+![Git](https://img.shields.io/badge/Git-17151D?style=flat-square&logo=git&logoColor=F05032)
+![Docker](https://img.shields.io/badge/Docker-17151D?style=flat-square&logo=docker&logoColor=2496ED)
+![Linux](https://img.shields.io/badge/Linux-17151D?style=flat-square&logo=linux&logoColor=FCC624)
+![VS Code](https://img.shields.io/badge/VS_Code-17151D?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-17151D?style=flat-square&logo=intellijidea&logoColor=FFFFFF)
+![Figma](https://img.shields.io/badge/Figma-17151D?style=flat-square&logo=figma&logoColor=F24E1E)
 
 ---
 
-### 🍳 Recetas
-
-Aplicación web para visualizar y organizar recetas mediante una interfaz responsiva y estructurada por categorías.
-
-**Tecnologías:** Angular · Firebase · TypeScript
-
-[Ver repositorio →](https://github.com/KevinGRST/recetas)
-
----
-
-## 🧠 Intereses técnicos
-
-Además del desarrollo de aplicaciones, me interesa comprender cómo funcionan los sistemas internamente.
-
-Actualmente exploro temas relacionados con:
-
-* Programación de sistemas
-* Rust y desarrollo de bajo nivel
-* Arquitectura de sistemas
-* Sistemas operativos
-* Drivers
-* Kernels
-* Rendimiento y gestión de recursos
-
-Mi objetivo es ampliar mi comprensión del software desde las aplicaciones hasta las capas más cercanas al sistema.
-
----
-
-## 📊 GitHub
+## Actividad en GitHub
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=KevinGRST\&show_icons=true\&theme=github_dark\&hide_border=true\&include_all_commits=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KevinGRST\&layout=compact\&theme=github_dark\&hide_border=true)
-
-</div>
-
----
-
-<div align="center">
-
-### Gracias por visitar mi perfil 👋
-
-Siempre estoy aprendiendo, construyendo proyectos y explorando nuevas tecnologías.
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=KevinGRST&show_icons=true&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=9D4EDD&icon_color=9D4EDD&text_color=C9D1D9" alt="GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KevinGRST&layout=compact&hide_border=true&bg_color=00000000&title_color=9D4EDD&text_color=C9D1D9" alt="Top Languages" />
 
 </div>
