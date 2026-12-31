@@ -105,7 +105,6 @@ Además del desarrollo de aplicaciones con **TypeScript, NestJS y React/Next.js*
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=KevinGRST&show_icons=true&hide_border=true&include_all_commits=true&bg_color=00000000&title_color=9D4EDD&icon_color=9D4EDD&text_color=C9D1D9" alt="GitHub Stats" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KevinGRST&layout=compact&hide_border=true&bg_color=00000000&title_color=9D4EDD&text_color=C9D1D9" alt="Top Languages" />
+<img src="https://streak-stats.demolab.com?user=KevinGRST&hide_border=true&background=17151D&ring=9D4EDD&fire=9D4EDD&currStreakLabel=9D4EDD&sideLabels=E6EDF3&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub Streak" />
 
 </div>
